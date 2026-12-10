@@ -1,8 +1,8 @@
-const express = require('express')
+﻿const express = require('express')
 const app = express()
 
 app.get('/', (req, res) => {
-  res.send('<h1>Pipe open</h1>')
+  res.send('<h1>Pipe open - Watchtower updated!</h1>')
 })
 
 app.get('/sekret', (req, res) => {
